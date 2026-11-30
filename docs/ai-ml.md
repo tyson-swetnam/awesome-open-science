@@ -160,6 +160,8 @@ Open source AI and machine learning tools, frameworks, and platforms for researc
 
 ### Research & Literature Analysis
 
+[AI Science Tracker](https://aisciencetracker.org/){target=_blank} - open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level; JSON API, MCP server and CC BY 4.0 datasets
+
 [Bango](https://github.com/Bilal-S/Bango/blob/main/README.md){target=_blank} - open source AI-powered desktop app for systematic literature review screening, search, bibliometric analysis, and PRISMA 2020 diagrams; local-first and privacy-preserving
 
 ## :material-scale-balance: AI Ethics & Responsible AI
