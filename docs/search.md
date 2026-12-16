@@ -24,6 +24,8 @@
 
 [Amazon Science Knowledge Graphs](https://www.amazon.science/tag/knowledge-graphs){target=_blank} - research publications on knowledge graph technology
 
+[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com){target=_blank} - CC BY 4.0 15-language evidence-based health reference directory (Zenodo DOI 10.5281/zenodo.25181432), 2-level medical knowledge graph API (`/api/graph.json`), 16 core (41 web / 37 MCP) clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`)
+
 ## :material-search-web: Literature & Document Search
 
 ### Open Bibliographic Databases
