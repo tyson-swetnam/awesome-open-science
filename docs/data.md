@@ -233,6 +233,8 @@
 
 [OSM US Forest Service Data](https://wiki.openstreetmap.org/wiki/US_Forest_Service_Data){target=_blank} - Forest Service datasets available in OpenStreetMap
 
+[Japan Green Tea Production & Trade Dataset (1926–2026)](https://github.com/carrabre/japanese-tea-production-data){target=_blank} - CC BY 4.0 / Japan PDL 1.0 agricultural time-series dataset (CSV, JSON, Frictionless Data Package, and Colab notebook) compiled from official MAFF Crop Statistics and MOF Trade Statistics
+
 ## Standards
 
 [W3C (World Wide Web Consortium)](https://www.w3.org/){target=_blank} - international web standards organization
